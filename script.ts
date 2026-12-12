@@ -1,52 +1,48 @@
-// Add
-function add(): void {
-    let a: number = Number(
-        (document.getElementById("num1") as HTMLInputElement).value
-    );
-    let b: number = Number(
-        (document.getElementById("num2") as HTMLInputElement).value
-    );
-    let result: number = a + b;
-    document.getElementById("result")!.innerText = "Result: " + result;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
 }
-
-// Subtract
-function subtract(): void {
-    let a: number = Number(
-        (document.getElementById("num1") as HTMLInputElement).value
-    );
-    let b: number = Number(
-        (document.getElementById("num2") as HTMLInputElement).value
-    );
-    let result: number = a - b;
-    document.getElementById("result")!.innerText = "Result: " + result;
+.calculator {
+    background-color: white;
+    width: 350px;
+    max-width: calc(100% - 70px);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #cccccc;
 }
-
-// Multiply
-function multiply(): void {
-    let a: number = Number(
-        (document.getElementById("num1") as HTMLInputElement).value
-    );
-    let b: number = Number(
-        (document.getElementById("num2") as HTMLInputElement).value
-    );
-    let result: number = a * b;
-    document.getElementById("result")!.innerText = "Result: " + result;
+h2 { text-align: center; color: #172b4d; }
+label { display: block; margin-top: 15px; }
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
 }
-
-// Divide
-function divide(): void {
-    let a: number = Number(
-        (document.getElementById("num1") as HTMLInputElement).value
-    );
-    let b: number = Number(
-        (document.getElementById("num2") as HTMLInputElement).value
-    );
-    if (b === 0) {
-        document.getElementById("result")!.innerText = "Cannot divide by zero";
-    } else {
-        let result: number = a / b;
-        document.getElementById("result")!.innerText = "Result: " + result;
-    }
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 15px;
 }
-
+button {
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover { background-color: #1d4ed8; }
+#result {
+    background-color: #eaf0fa;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
